@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Sonrisa Perfecta</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    color:#d89ca4;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)),
+    url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    color:#d89ca4;
+}
+
+.hero-content p{
+    margin-top:20px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#d89ca4;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#c17d87;
+}
+
+section{
+    padding:90px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+    color:#d89ca4;
+    font-size:40px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text h3{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.servicios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#d89ca4;
+    margin-bottom:15px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.testimonios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.testimonio{
+    background:#fff7f8;
+    padding:25px;
+    border-radius:20px;
+}
+
+.contacto{
+    text-align:center;
+}
+
+.contacto p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    background:#25D366;
+    color:white;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+nav{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">Sonrisa Perfecta</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+<h1>Diseño de Sonrisa Premium</h1>
+
+<p>
+Transformamos sonrisas con tratamientos estéticos modernos,
+seguros y personalizados.
+</p>
+
+<a href="https://wa.me/5355555555" class="btn">
+Reservar por WhatsApp
+</a>
+
+</div>
+</section>
+
+<section id="nosotros">
+
+<div class="container">
+
+<h2 class="titulo">Sobre la Doctora</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200">
+
+<div class="about-text">
+
+<h3>Dra. María González</h3>
+
+<p>
+Especialista en estética dental con amplia experiencia en
+diseño de sonrisa, carillas y blanqueamiento dental.
+Nuestro objetivo es ayudarte a recuperar la confianza
+y lucir una sonrisa espectacular.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<div class="container">
+
+<h2 class="titulo">Servicios Estéticos</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>Diseño de Sonrisa</h3>
+<p>Transformación completa de tu sonrisa.</p>
+</div>
+
+<div class="card">
+<h3>Carillas Dentales</h3>
+<p>Mejora la forma y apariencia de tus dientes.</p>
+</div>
+
+<div class="card">
+<h3>Blanqueamiento</h3>
+<p>Sonrisa más brillante y natural.</p>
+</div>
+
+<div class="card">
+<h3>Rehabilitación Estética</h3>
+<p>Tratamientos personalizados.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<div class="container">
+
+<h2 class="titulo">Antes y Después</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1200">
+
+<img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200">
+
+<img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=1200">
+
+<img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=1200">
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="titulo">Lo que dicen nuestros pacientes</h2>
+
+<div class="testimonios">
+
+<div class="testimonio">
+⭐⭐⭐⭐⭐
+<p>
+"Excelente atención. Mi sonrisa cambió completamente."
+</p>
+</div>
+
+<div class="testimonio">
+⭐⭐⭐⭐⭐
+<p>
+"Resultados increíbles y trato muy profesional."
+</p>
+</div>
+
+<div class="testimonio">
+⭐⭐⭐⭐⭐
+<p>
+"Volvería a realizarme cualquier tratamiento aquí."
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<div class="container contacto">
+
+<h2 class="titulo">Contacto</h2>
+
+<p>📍 La Habana, Cuba</p>
+
+<p>📞 +53 5555 5555</p>
+
+<p>📧 contacto@sonrisaperfecta.com</p>
+
+<a href="https://wa.me/5355555555" class="btn">
+Escribir por WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Clínica Sonrisa Perfecta | Todos los derechos reservados
+</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5355555555">
+💬
+</a>
+
+</body>
+</html> 
